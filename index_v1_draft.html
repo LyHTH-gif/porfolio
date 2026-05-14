@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hoang Ly — Senior BA &amp; Product Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --cream:  #FBF8EE;
+    --white:  #FFFFFF;
+    --navy:   #0D1B4B;
+    --yellow: #F5C800;
+    --ylite:  #FFF0A0;
+    --coral:  #E8431A;
+    --clite:  #FFD8CC;
+    --mint:   #00A389;
+    --mlite:  #C0F0E5;
+    --lav:    #6B4BC4;
+    --llite:  #DDD4FF;
+    --gray:   #5A6070;
+    --light:  #DDD8CC;
+    --text:   #0D1B4B;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--text); background: var(--cream); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+  /* ═══ NAV ═══ */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5%; height: 64px;
+    background: rgba(251,248,238,.96); backdrop-filter: blur(14px);
+    border-bottom: 1.5px solid var(--light);
+  }
+  nav.scrolled { box-shadow: 0 2px 24px rgba(13,27,75,.08); }
+  .nav-logo { font-weight: 800; font-size: 1.05rem; color: var(--navy); display: flex; align-items: center; gap: 7px; }
+  .logo-pip { width: 10px; height: 10px; border-radius: 50%; background: var(--yellow); flex-shrink: 0; }
+  .nav-links { display: flex; gap: 26px; list-style: none; }
+  .nav-links a { font-size: .84rem; font-weight: 600; color: var(--gray); text-decoration: none; transition: color .2s; }
+  .nav-links a:hover { color: var(--navy); }
+  .nav-right { display: flex; align-items: center; gap: 12px; }
+
+  /* Language toggle */
+  .lang-toggle {
+    display: flex; gap: 2px;
+    background: var(--light); border-radius: 50px; padding: 3px;
+  }
+  .lang-btn {
+    padding: 5px 13px; border-radius: 50px; border: none; cursor: pointer;
+    font-size: .77rem; font-weight: 800; font-family: inherit;
+    background: transparent; color: var(--gray); transition: all .22s;
+  }
+  .lang-btn.active {
+    background: var(--navy); color: var(--white);
+    box-shadow: 0 2px 8px rgba(13,27,75,.25);
+  }
+
+  .nav-cta {
+    padding: 9px 20px; border-radius: 50px;
+    background: var(--navy); color: var(--white);
+    font-size: .82rem; font-weight: 700; text-decoration: none; transition: all .2s;
+  }
+  .nav-cta:hover { background: var(--coral); }
+
+  /* ═══ HERO ═══ */
+  #hero {
+    min-height: 100vh; padding: 90px 5% 70px;
+    display: flex; align-items: center;
+    background: var(--cream); position: relative; overflow: hidden;
+  }
+  .deco-circle-y {
+    position: absolute; width: 520px; height: 520px; border-radius: 50%;
+    background: var(--yellow); opacity: .28; right: -60px; top: -80px; pointer-events: none;
+  }
+  .deco-circle-c {
+    position: absolute; width: 240px; height: 240px; border-radius: 50%;
+    background: var(--coral); opacity: .22; left: -40px; top: 80px; pointer-events: none;
+  }
+  .deco-circle-m {
+    position: absolute; width: 200px; height: 200px; border-radius: 50%;
+    background: var(--mint); opacity: .22; left: 32%; bottom: -40px; pointer-events: none;
+  }
+  .deco-dots {
+    position: absolute; right: 6%; top: 18%;
+    display: grid; grid-template-columns: repeat(6,1fr); gap: 12px;
+    opacity: .45; pointer-events: none;
+  }
+  .deco-dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--navy); display: block; }
+
+  .hero-inner {
+    display: grid; grid-template-columns: 1fr 420px; gap: 64px;
+    align-items: center; max-width: 1160px; margin: 0 auto; position: relative; z-index: 1;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 18px; border-radius: 50px; background: var(--yellow);
+    font-size: .74rem; font-weight: 800; color: var(--navy);
+    letter-spacing: 1px; text-transform: uppercase; margin-bottom: 22px;
+    box-shadow: 0 4px 14px rgba(245,200,0,.4);
+  }
+  .hero-name {
+    font-size: clamp(3.2rem, 5.5vw, 5.4rem); font-weight: 800;
+    line-height: .98; color: var(--navy); letter-spacing: -2px; margin-bottom: 6px;
+  }
+  .hero-name .brushline { position: relative; display: inline-block; }
+  .hero-name .brushline::after {
+    content: ''; position: absolute; left: -4px; bottom: 4px; right: -4px; height: 18px;
+    background: var(--yellow); border-radius: 4px; opacity: .85; z-index: -1;
+    transform: skewX(-3deg) rotate(-.5deg);
+  }
+  .hero-tagline {
+    font-family: 'Fraunces', serif; font-style: italic; font-weight: 300;
+    font-size: clamp(1.05rem, 1.8vw, 1.35rem); color: var(--gray);
+    line-height: 1.55; margin-bottom: 22px; max-width: 480px;
+  }
+  .hero-tagline strong { color: var(--navy); font-style: normal; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; }
+  .tagline-sub { display: block; text-align: center; }
+  .hero-bio { font-size: .93rem; line-height: 1.85; color: #4B5563; max-width: 460px; margin-bottom: 36px; }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-coral {
+    padding: 14px 28px; border-radius: 50px; background: var(--coral); color: var(--white);
+    font-weight: 800; font-size: .9rem; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    box-shadow: 0 6px 20px rgba(232,67,26,.35); transition: transform .15s, box-shadow .2s;
+  }
+  .btn-coral:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(232,67,26,.45); }
+  .btn-outline-navy {
+    padding: 14px 26px; border-radius: 50px; border: 2px solid var(--navy); color: var(--navy);
+    font-weight: 700; font-size: .9rem; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px; transition: all .2s;
+  }
+  .btn-outline-navy:hover { background: var(--navy); color: var(--white); }
+
+  /* Photo */
+  .hero-photo-wrap { position: relative; display: flex; justify-content: center; padding: 40px 80px; }
+  .photo-frame { position: relative; width: 320px; height: 390px; }
+  .photo-frame::before {
+    content: ''; position: absolute; inset: 0;
+    border-radius: 160px 160px 100px 100px;
+    background: var(--yellow); opacity: .55; transform: translate(16px,16px);
+  }
+  .photo-frame::after {
+    content: ''; position: absolute; inset: 0;
+    border-radius: 160px 160px 100px 100px;
+    border: 4px solid var(--coral); opacity: .7; transform: translate(-12px,-12px);
+  }
+  .photo-frame img {
+    position: relative; z-index: 1; width: 100%; height: 100%;
+    border-radius: 160px 160px 100px 100px;
+    object-fit: cover; object-position: center top;
+  }
+
+  /* Domain badges */
+  .dbadge {
+    position: absolute; z-index: 2; background: var(--white);
+    border-radius: 16px; padding: 11px 14px;
+    display: flex; align-items: center; gap: 9px;
+    box-shadow: 0 8px 32px rgba(13,27,75,.13); white-space: nowrap;
+  }
+  .dbadge .dbi { width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: .85rem; }
+  .dbadge .dbt { font-size: .8rem; font-weight: 800; color: var(--navy); }
+  .dbadge .dbs { font-size: .68rem; color: var(--gray); font-weight: 500; }
+  .db1 { top: 5px; left: -55px; animation: fbadge 3.8s ease-in-out infinite; }
+  .db2 { top: 5px; right: -55px; animation: fbadge 4.2s ease-in-out infinite 1s; }
+  .db3 { bottom: 70px; left: -65px; animation: fbadge 4.5s ease-in-out infinite 2s; }
+  .db4 { bottom: 70px; right: -55px; animation: fbadge 4.0s ease-in-out infinite .5s; }
+  @keyframes fbadge { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+
+  /* ═══ SECTION SHARED ═══ */
+  section { padding: 88px 5%; }
+  .sec-in { max-width: 1100px; margin: 0 auto; }
+  .sec-tag { display: inline-flex; align-items: center; gap: 8px; font-size: .71rem; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 12px; }
+  .sec-tag .pip { width: 22px; height: 3px; border-radius: 2px; }
+  .stg-coral { color: var(--coral); } .stg-coral .pip { background: var(--coral); }
+  .stg-mint  { color: #007A63; }    .stg-mint  .pip { background: var(--mint); }
+  .stg-lav   { color: var(--lav); } .stg-lav   .pip { background: var(--lav); }
+  .stg-navy  { color: var(--navy); }.stg-navy  .pip { background: var(--navy); }
+  .stg-yw    { color: #8A6500; }    .stg-yw    .pip { background: var(--yellow); }
+  h2.h2 { font-size: clamp(2rem, 3.5vw, 2.9rem); font-weight: 800; color: var(--navy); letter-spacing: -1.2px; line-height: 1.1; margin-bottom: 12px; }
+  .h2-hollow { -webkit-text-stroke: 2.5px var(--navy); color: transparent; }
+  .sdesc { font-size: .94rem; color: var(--gray); line-height: 1.75; max-width: 520px; margin-bottom: 48px; }
+
+  /* ═══ ABOUT ═══ */
+  #about { background: var(--white); position: relative; overflow: hidden; }
+  .about-deco-ring { position: absolute; width: 360px; height: 360px; border-radius: 50%; border: 60px solid var(--yellow); opacity: .35; right: -80px; top: -80px; pointer-events: none; }
+  .about-deco-dot  { position: absolute; width: 160px; height: 160px; border-radius: 50%; background: var(--coral); opacity: .18; bottom: -40px; left: 8%; pointer-events: none; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; position: relative; z-index: 1; }
+  .about-text { position: relative; }
+  .big-q { font-family: 'Fraunces', serif; font-style: italic; font-size: 7rem; line-height: .7; color: var(--yellow); opacity: .35; position: absolute; top: -16px; left: -8px; user-select: none; }
+  .about-text p { font-size: .95rem; line-height: 1.9; color: #374151; margin-bottom: 16px; padding-left: 12px; border-left: 3px solid transparent; }
+  .about-text p:first-of-type { border-color: var(--yellow); }
+  .about-text p strong { color: var(--navy); }
+  .vcard { display: flex; gap: 14px; align-items: flex-start; padding: 20px; border-radius: 20px; margin-bottom: 14px; transition: transform .2s; }
+  .vcard:hover { transform: translateX(8px); }
+  .vcard:nth-child(1) { background: var(--yellow); }
+  .vcard:nth-child(2) { background: var(--coral); }
+  .vcard:nth-child(3) { background: var(--mint); }
+  .vci { width: 40px; height: 40px; border-radius: 12px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 1rem; background: rgba(255,255,255,.3); color: var(--navy); }
+  .vcard:nth-child(2) .vci, .vcard:nth-child(3) .vci { color: var(--white); }
+  .vcard h4 { font-size: .9rem; font-weight: 800; color: var(--navy); margin-bottom: 3px; }
+  .vcard:nth-child(2) h4, .vcard:nth-child(3) h4 { color: var(--white); }
+  .vcard p { font-size: .82rem; color: rgba(0,0,0,.55); line-height: 1.55; }
+  .vcard:nth-child(2) p, .vcard:nth-child(3) p { color: rgba(255,255,255,.82); }
+
+  /* ═══ STATS ═══ */
+  .stats-strip {
+    background: var(--navy); display: grid; grid-template-columns: repeat(4,1fr);
+    position: relative; overflow: hidden;
+  }
+  .stats-strip::after {
+    content: ''; position: absolute; inset: 0;
+    background: repeating-linear-gradient(-55deg,rgba(255,255,255,.025) 0,rgba(255,255,255,.025) 1px,transparent 1px,transparent 32px);
+  }
+  .st-block { padding: 42px 20px; text-align: center; border-right: 1px solid rgba(255,255,255,.08); position: relative; z-index: 1; }
+  .st-block:last-child { border-right: none; }
+  .st-pip { height: 4px; width: 40px; border-radius: 0 0 4px 4px; margin: 0 auto 16px; }
+  .st1 .st-pip{background:#F5C800;} .st2 .st-pip{background:#FF6B3D;} .st3 .st-pip{background:#00D4B0;} .st4 .st-pip{background:#B39DFF;}
+  .st-num { font-size: 2.8rem; font-weight: 800; letter-spacing: -1px; line-height: 1; }
+  .st1 .st-num{color:#F5C800;} .st2 .st-num{color:#FF6B3D;} .st3 .st-num{color:#00D4B0;} .st4 .st-num{color:#B39DFF;}
+  .st-lbl { font-size: .75rem; color: rgba(255,255,255,.45); margin-top: 8px; font-weight: 500; }
+
+  /* ═══ EXPERIENCE SLIDER ═══ */
+  #experience { background: var(--cream); overflow: hidden; }
+  .exp-timeline {
+    position: relative; max-width: 820px; margin: 0 auto 40px;
+    display: flex; align-items: flex-start; gap: 0;
+  }
+  .exp-timeline::before {
+    content: ''; position: absolute; top: 10px; left: 16px; right: 16px; height: 2px;
+    background: var(--light); z-index: 0;
+  }
+  .tl-stop { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 1; cursor: pointer; position: relative; z-index: 1; transition: all .2s; padding-top: 0; }
+  .tl-stop:hover .tl-dot { transform: scale(1.2); }
+  .tl-dot { width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--light); background: var(--white); transition: all .3s; position: relative; }
+  .tl-dot::after { content: ''; position: absolute; inset: 3px; border-radius: 50%; background: transparent; transition: background .3s; }
+  .tl-stop.active .tl-dot { border-color: var(--coral); transform: scale(1.3); }
+  .tl-stop.active .tl-dot::after { background: var(--coral); }
+  .tl-co { font-size: .68rem; font-weight: 700; color: var(--gray); text-align: center; line-height: 1.3; white-space: nowrap; transition: color .3s; margin-top: 4px; }
+  .tl-yr { font-size: .6rem; color: #9CA3AF; font-weight: 500; text-align: center; }
+  .tl-stop.active .tl-co { color: var(--navy); font-weight: 800; }
+  .tl-stop.active .tl-yr { color: var(--coral); }
+
+  .slider-outer { max-width: 820px; margin: 0 auto; position: relative; }
+  .slider-viewport { overflow: hidden; border-radius: 24px; }
+  .slider-track { display: flex; transition: transform .48s cubic-bezier(.4,0,.2,1); }
+  .exp-slide { min-width: 100%; padding: 0 2px; }
+  .slide-card {
+    background: var(--white); border-radius: 22px; padding: 36px 40px;
+    box-shadow: 0 4px 32px rgba(13,27,75,.08); min-height: 360px;
+    border-top: 4px solid var(--coral);
+  }
+  .sc-ninety { border-color: var(--mint); }
+  .sc-spba   { border-color: var(--lav); }
+  .sc-sppm   { border-color: #C4A9F0; }
+  .sc-uniqlo { border-color: var(--yellow); }
+  .sc-ey     { border-color: var(--coral); }
+  .slide-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+  .slide-title { font-size: 1.12rem; font-weight: 800; color: var(--navy); }
+  .slide-badge { font-size: .72rem; font-weight: 800; padding: 5px 12px; border-radius: 50px; letter-spacing: .3px; white-space: nowrap; }
+  .sb-mint   { background: var(--mlite); color: #007A63; }
+  .sb-lav    { background: var(--llite); color: var(--lav); }
+  .sb-lav2   { background: #EDE8FF; color: #6D4FC1; }
+  .sb-yellow { background: var(--ylite); color: #8A6500; }
+  .sb-coral  { background: var(--clite); color: var(--coral); }
+  .slide-org { font-size: .84rem; font-weight: 600; color: var(--gray); margin-bottom: 22px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .slide-org .period { font-size: .74rem; font-weight: 700; padding: 2px 10px; border-radius: 50px; background: var(--cream); color: var(--gray); }
+  .slide-bullets { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .slide-bullets li { font-size: .87rem; color: #374151; line-height: 1.65; padding-left: 20px; position: relative; }
+  .slide-bullets li::before { content: '▸'; position: absolute; left: 0; font-size: .72rem; top: 4px; }
+  .sc-ninety .slide-bullets li::before { color: var(--mint); }
+  .sc-spba   .slide-bullets li::before { color: var(--lav); }
+  .sc-sppm   .slide-bullets li::before { color: #9B7FD4; }
+  .sc-uniqlo .slide-bullets li::before { color: #C89800; }
+  .sc-ey     .slide-bullets li::before { color: var(--coral); }
+  .slide-bullets li strong { color: var(--navy); }
+  .slider-arrow {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 46px; height: 46px; border-radius: 50%;
+    background: var(--white); border: 2px solid var(--light); color: var(--navy); font-size: .9rem;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 10;
+    box-shadow: 0 4px 16px rgba(13,27,75,.1); transition: all .2s;
+  }
+  .slider-arrow:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+  .arrow-prev { left: -62px; }
+  .arrow-next { right: -62px; }
+  .slider-dots { display: flex; justify-content: center; gap: 8px; margin-top: 24px; }
+  .sdot { width: 8px; height: 8px; border-radius: 50%; background: var(--light); cursor: pointer; transition: all .3s; border: none; }
+  .sdot.active { background: var(--coral); width: 24px; border-radius: 4px; }
+
+  /* ═══ SKILLS ═══ */
+  #skills { background: var(--white); }
+  .skills-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+  .sg { border-radius: 22px; padding: 26px; transition: transform .2s, box-shadow .2s; }
+  .sg:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(13,27,75,.15); }
+  .sg:nth-child(1) { background: #00A389; }
+  .sg:nth-child(2) { background: #F5C800; }
+  .sg:nth-child(3) { background: #E8431A; }
+  .sg:nth-child(4) { background: #6B4BC4; }
+  .sg:nth-child(5) { background: #1B5FC4; }
+  .sg:nth-child(6) { background: #0D1B4B; }
+  .sg-head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+  .sg-ic { width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: .9rem; background: rgba(255,255,255,.25); }
+  .sg:nth-child(2) .sg-ic { background: rgba(0,0,0,.15); }
+  .sg-ic i { color: var(--white); }
+  .sg:nth-child(2) .sg-ic i { color: var(--navy); }
+  .sg-title { font-size: .75rem; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; color: rgba(255,255,255,.9); }
+  .sg:nth-child(2) .sg-title { color: rgba(13,27,75,.8); }
+  .stags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .stag { padding: 5px 12px; border-radius: 50px; font-size: .76rem; font-weight: 600; background: rgba(255,255,255,.15); color: rgba(255,255,255,.9); border: 1.5px solid rgba(255,255,255,.25); transition: all .18s; cursor: default; }
+  .sg:nth-child(2) .stag { background: rgba(0,0,0,.1); color: rgba(13,27,75,.8); border-color: rgba(0,0,0,.15); }
+  .stag.h { background: rgba(255,255,255,.28); color: #fff; border-color: rgba(255,255,255,.5); font-weight: 800; }
+  .sg:nth-child(2) .stag.h { background: rgba(0,0,0,.2); color: var(--navy); border-color: rgba(0,0,0,.3); }
+  .stag:hover { background: rgba(255,255,255,.38); color: #fff; }
+  .sg:nth-child(2) .stag:hover { background: rgba(0,0,0,.25); color: var(--navy); }
+
+  /* ═══ PROJECTS ═══ */
+  #projects { background: var(--cream); }
+  .proj-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 28px; }
+  .proj-card { border-radius: 26px; overflow: hidden; box-shadow: 0 4px 24px rgba(13,27,75,.07); transition: transform .25s, box-shadow .25s; }
+  .proj-card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px rgba(13,27,75,.14); }
+  .pc-hd { padding: 34px 34px 28px; position: relative; overflow: hidden; }
+  .pc-hd::before { content: ''; position: absolute; width: 200px; height: 200px; border-radius: 50%; background: rgba(255,255,255,.1); bottom: -70px; right: -50px; }
+  .pc-hd::after  { content: ''; position: absolute; width: 100px; height: 100px; border-radius: 50%; background: rgba(255,255,255,.08); top: -30px; left: -20px; }
+  .pc1 .pc-hd { background: linear-gradient(140deg,#00A389 0%,#004D3D 100%); }
+  .pc2 .pc-hd { background: linear-gradient(140deg,#E8431A 0%,#6B1500 100%); }
+  .pc-type { font-size: .7rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px; color: rgba(255,255,255,.7); display: flex; align-items: center; gap: 6px; position: relative; z-index: 1; }
+  .pc-name { font-size: 1.5rem; font-weight: 800; color: var(--white); line-height: 1.2; margin-bottom: 6px; position: relative; z-index: 1; }
+  .pc-org  { font-size: .8rem; color: rgba(255,255,255,.5); position: relative; z-index: 1; }
+  .pc-bd { padding: 28px 34px; background: var(--white); }
+  .pc-lbl { font-size: .69rem; font-weight: 800; letter-spacing: .9px; text-transform: uppercase; margin-bottom: 7px; margin-top: 18px; }
+  .pc-lbl:first-child { margin-top: 0; }
+  .pc1 .pc-lbl { color: var(--mint); }
+  .pc2 .pc-lbl { color: var(--coral); }
+  .pc-bd p { font-size: .86rem; color: #374151; line-height: 1.7; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
+  .chip { padding: 6px 13px; border-radius: 50px; font-size: .77rem; font-weight: 700; }
+  .pc1 .chip { background: var(--mlite); color: #007A63; }
+  .pc2 .chip { background: var(--clite); color: var(--coral); }
+  .pc-ft { padding: 14px 34px; display: flex; flex-wrap: wrap; gap: 7px; background: var(--cream); border-top: 1.5px solid var(--light); }
+  .tpill { font-size: .72rem; color: var(--gray); font-weight: 500; padding: 4px 10px; background: var(--white); border-radius: 50px; border: 1px solid var(--light); }
+
+  /* ═══ CONTACT ═══ */
+  #contact { background: var(--navy); text-align: center; position: relative; overflow: hidden; }
+  #contact::before { content: ''; position: absolute; width: 500px; height: 500px; border-radius: 50%; background: rgba(245,200,0,.07); top: -150px; left: 50%; transform: translateX(-50%); }
+  #contact::after  { content: ''; position: absolute; width: 280px; height: 280px; border-radius: 50%; background: rgba(232,67,26,.08); bottom: -80px; right: -40px; }
+  #contact .sec-in { position: relative; z-index: 1; }
+  #contact h2.h2 { color: var(--white); }
+  #contact .sdesc { color: rgba(255,255,255,.5); margin-left: auto; margin-right: auto; }
+  #contact .stg-yw { color: rgba(245,200,0,.75); }
+  #contact .stg-yw .pip { background: var(--yellow); opacity: .6; }
+  .clinks { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+  .clink {
+    display: flex; align-items: center; gap: 9px;
+    padding: 14px 24px; border-radius: 50px;
+    background: rgba(255,255,255,.08); border: 1.5px solid rgba(255,255,255,.15);
+    color: var(--white); font-size: .88rem; font-weight: 700; text-decoration: none; transition: all .2s;
+  }
+  .clink:hover { background: var(--yellow); border-color: var(--yellow); color: var(--navy); }
+
+  /* ═══ FOOTER ═══ */
+  footer { background: #060E22; text-align: center; padding: 24px 5%; color: rgba(255,255,255,.25); font-size: .77rem; }
+
+  /* ═══ ANIMATIONS ═══ */
+  .fade-in { opacity: 0; transform: translateY(26px); transition: opacity .65s ease, transform .65s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* ═══ CASE STUDY MODAL ═══ */
+  .modal-overlay {
+    position: fixed; inset: 0; z-index: 500;
+    background: rgba(13,27,75,.72); backdrop-filter: blur(10px);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; pointer-events: none;
+    transition: opacity .3s ease;
+    padding: 20px;
+  }
+  .modal-overlay.open { opacity: 1; pointer-events: auto; }
+  .modal-box {
+    background: var(--white); border-radius: 28px;
+    width: 100%; max-width: 900px; max-height: 90vh;
+    display: flex; flex-direction: column; overflow: hidden;
+    box-shadow: 0 32px 80px rgba(13,27,75,.3);
+    transform: translateY(30px) scale(.98);
+    transition: transform .38s cubic-bezier(.34,1.56,.64,1);
+  }
+  .modal-overlay.open .modal-box { transform: translateY(0) scale(1); }
+
+  /* Modal top bar */
+  .modal-topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 28px 0; flex-shrink: 0;
+  }
+  .modal-tabs {
+    display: flex; gap: 6px; flex-wrap: wrap;
+  }
+  .mtab {
+    padding: 8px 16px; border-radius: 50px; border: 2px solid var(--light);
+    background: transparent; color: var(--gray);
+    font-size: .78rem; font-weight: 700; font-family: inherit;
+    cursor: pointer; transition: all .22s; white-space: nowrap;
+  }
+  .mtab.active-0 { background: var(--mint);   border-color: var(--mint);   color: #fff; }
+  .mtab.active-1 { background: var(--coral);  border-color: var(--coral);  color: #fff; }
+  .mtab.active-2 { background: var(--lav);    border-color: var(--lav);    color: #fff; }
+  .mtab:hover:not([class*="active"]) { border-color: var(--navy); color: var(--navy); }
+  .modal-close {
+    width: 36px; height: 36px; border-radius: 50%;
+    border: none; background: var(--light); color: var(--gray);
+    font-size: 1.1rem; cursor: pointer; display: flex; align-items: center;
+    justify-content: center; flex-shrink: 0; transition: all .2s;
+  }
+  .modal-close:hover { background: var(--coral); color: #fff; }
+
+  /* Modal body */
+  .modal-body { overflow-y: auto; padding: 28px; flex: 1; }
+  .modal-body::-webkit-scrollbar { width: 4px; }
+  .modal-body::-webkit-scrollbar-thumb { background: var(--light); border-radius: 4px; }
+
+  /* Case study layout */
+  .cs-wrap { display: grid; grid-template-columns: 240px 1fr; gap: 28px; }
+  .cs-sidebar {
+    position: sticky; top: 0; align-self: start;
+  }
+  .cs-meta {
+    background: var(--cream); border-radius: 18px; padding: 22px;
+    margin-bottom: 16px;
+  }
+  .cs-type { font-size: .68rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+  .cs-name { font-size: 1.15rem; font-weight: 800; color: var(--navy); line-height: 1.2; margin-bottom: 6px; }
+  .cs-org  { font-size: .78rem; color: var(--gray); margin-bottom: 16px; }
+  .cs-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .cs-tag  { padding: 4px 10px; border-radius: 50px; font-size: .72rem; font-weight: 600; background: var(--white); color: var(--gray); border: 1px solid var(--light); }
+
+  .cs-nav-hint { font-size: .74rem; color: var(--gray); text-align: center; padding: 12px; background: var(--cream); border-radius: 12px; line-height: 1.5; }
+
+  /* Case study sections */
+  .cs-section { margin-bottom: 28px; }
+  .cs-section-label {
+    font-size: .68rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
+    margin-bottom: 10px; display: flex; align-items: center; gap: 8px;
+  }
+  .cs-section-label::before { content: ''; display: block; width: 16px; height: 3px; border-radius: 2px; }
+  .cs-label-challenge::before { background: var(--coral); }
+  .cs-label-challenge { color: var(--coral); }
+  .cs-label-approach::before { background: var(--navy); }
+  .cs-label-approach { color: var(--navy); }
+  .cs-label-decisions::before { background: var(--yellow); }
+  .cs-label-decisions { color: #8A6500; }
+  .cs-label-outcome::before { background: var(--mint); }
+  .cs-label-outcome { color: #007A63; }
+
+  .cs-section p { font-size: .88rem; color: #374151; line-height: 1.75; margin-bottom: 10px; }
+  .cs-section strong { color: var(--navy); }
+
+  .cs-steps { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .cs-steps li { font-size: .86rem; color: #374151; line-height: 1.65; padding-left: 20px; position: relative; }
+  .cs-steps li::before { content: '▸'; position: absolute; left: 0; font-size: .7rem; top: 4px; color: var(--navy); }
+
+  .decision-card {
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 10px;
+    border-left: 4px solid var(--yellow);
+    background: var(--ylite);
+  }
+  .decision-card .dc-q { font-size: .78rem; font-weight: 800; color: #8A6500; margin-bottom: 4px; }
+  .decision-card .dc-a { font-size: .85rem; color: #374151; line-height: 1.6; }
+  .decision-card .dc-why { font-size: .78rem; color: var(--gray); margin-top: 5px; font-style: italic; }
+
+  .outcome-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .outcome-chip {
+    border-radius: 14px; padding: 14px 16px; text-align: center;
+    font-size: .82rem; font-weight: 700; color: var(--white);
+  }
+  .oc-mint   { background: var(--mint); }
+  .oc-navy   { background: var(--navy); }
+  .oc-coral  { background: var(--coral); }
+  .oc-yellow { background: var(--yellow); color: var(--navy); }
+  .oc-lav    { background: var(--lav); }
+  .outcome-chip .oc-val { font-size: 1.1rem; font-weight: 800; display: block; margin-bottom: 2px; }
+  .outcome-chip .oc-lbl { font-size: .72rem; opacity: .85; }
+
+  /* Hamburger */
+  .nav-hamburger {
+    display: none; flex-direction: column; justify-content: center; gap: 5px;
+    width: 38px; height: 38px; background: none; border: none; cursor: pointer;
+    padding: 6px; border-radius: 8px; transition: background .2s;
+  }
+  .nav-hamburger:hover { background: var(--light); }
+  .nav-hamburger span {
+    display: block; width: 22px; height: 2.5px; border-radius: 2px;
+    background: var(--navy); transition: all .28s cubic-bezier(.4,0,.2,1);
+  }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+  /* Mobile drawer */
+  .mobile-drawer {
+    display: none; position: fixed; top: 64px; left: 0; right: 0; z-index: 199;
+    background: rgba(251,248,238,.98); backdrop-filter: blur(18px);
+    border-bottom: 1.5px solid var(--light);
+    flex-direction: column; padding: 12px 0 20px;
+    transform: translateY(-8px); opacity: 0;
+    transition: transform .25s cubic-bezier(.34,1.56,.64,1), opacity .22s;
+    pointer-events: none;
+  }
+  .mobile-drawer.open { transform: translateY(0); opacity: 1; pointer-events: all; }
+  .mobile-drawer a {
+    display: block; padding: 13px 24px;
+    font-size: .95rem; font-weight: 700; color: var(--navy); text-decoration: none;
+    border-radius: 12px; margin: 0 12px 2px; transition: background .18s;
+  }
+  .mobile-drawer a:hover { background: var(--light); }
+  .mobile-drawer .drawer-cta {
+    margin: 12px 12px 0; padding: 13px 24px; border-radius: 50px;
+    background: var(--navy); color: var(--white); text-align: center; font-weight: 800;
+  }
+  .mobile-drawer .drawer-cta:hover { background: var(--coral); }
+
+  @media (max-width: 700px) {
+    .cs-wrap { grid-template-columns: 1fr; }
+    .cs-sidebar { position: static; }
+    .modal-body { padding: 18px; }
+    .modal-tabs { flex-wrap: nowrap; overflow-x: auto; gap: 6px; scrollbar-width: none; }
+    .modal-tabs::-webkit-scrollbar { display: none; }
+    .mtab { flex-shrink: 0; font-size: .78rem; padding: 7px 14px; }
+  }
+
+  /* ═══ RESPONSIVE ═══ */
+  @media (max-width: 960px) {
+    .hero-inner { grid-template-columns: 1fr; text-align: center; }
+    .hero-eyebrow { max-width: 100%; white-space: normal; text-align: center; justify-content: center; }
+    .hero-bio { margin-left: auto; margin-right: auto; }
+    .hero-tagline { margin-left: auto; margin-right: auto; }
+    .hero-actions { justify-content: center; }
+    .hero-photo-wrap { justify-content: center; padding: 20px 40px 40px; }
+    .photo-frame { width: 240px; height: 295px; }
+    .dbadge { padding: 7px 10px; gap: 6px; border-radius: 12px; }
+    .dbadge .dbi { width: 26px; height: 26px; font-size: .7rem; border-radius: 7px; }
+    .dbadge .dbt { font-size: .68rem; }
+    .dbadge .dbs { font-size: .58rem; }
+    .db1 { top: 0; left: 0; }
+    .db2 { top: 0; right: 0; }
+    .db3 { bottom: 20px; left: 0; }
+    .db4 { bottom: 20px; right: 0; }
+    .about-grid { grid-template-columns: 1fr; }
+    .skills-grid { grid-template-columns: 1fr 1fr; }
+    .proj-grid { grid-template-columns: 1fr; }
+    .stats-strip { grid-template-columns: 1fr 1fr; }
+    nav .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .mobile-drawer { display: flex; }
+    .arrow-prev { left: -6px; } .arrow-next { right: -6px; }
+    .lang-toggle { margin-right: 4px; }
+  }
+  @media (max-width: 600px) {
+    #hero { padding: 80px 20px 50px; }
+    .hero-name { letter-spacing: -1.5px; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .tl-co { font-size: .58rem; }
+    .slide-card { padding: 24px 20px; }
+    .nav-right { gap: 8px; }
+    .nav-cta { display: none; }
+    .contact-actions { flex-direction: column; align-items: stretch; }
+    .contact-actions a { text-align: center; justify-content: center; }
+    .section-pad { padding-left: 20px; padding-right: 20px; }
+    .outcome-grid { grid-template-columns: 1fr 1fr; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nb">
+  <div class="nav-logo"><span class="logo-pip"></span> Hoang Ly</div>
+  <ul class="nav-links">
+    <li><a href="#about"      data-i18n="nav.about">About</a></li>
+    <li><a href="#experience" data-i18n="nav.exp">Experience</a></li>
+    <li><a href="#skills"     data-i18n="nav.skills">Skills</a></li>
+    <li><a href="#projects"   data-i18n="nav.projects">Projects</a></li>
+    <li><a href="#contact"    data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="en" onclick="switchLang('en')">EN</button>
+      <button class="lang-btn"        data-lang="vi" onclick="switchLang('vi')">VI</button>
+    </div>
+    <a href="#contact" class="nav-cta" data-i18n="nav.cta">Let's Connect</a>
+    <button class="nav-hamburger" id="hamburger" onclick="toggleDrawer()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="#about"      data-i18n="nav.about" onclick="closeDrawer()">About</a>
+  <a href="#experience" data-i18n="nav.exp"   onclick="closeDrawer()">Experience</a>
+  <a href="#skills"     data-i18n="nav.skills" onclick="closeDrawer()">Skills</a>
+  <a href="#projects"   data-i18n="nav.projects" onclick="closeDrawer()">Projects</a>
+  <a href="#contact"    data-i18n="nav.contact" onclick="closeDrawer()">Contact</a>
+  <a href="#contact" class="drawer-cta" data-i18n="nav.cta" onclick="closeDrawer()">Let's Connect</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="deco-circle-y"></div><div class="deco-circle-c"></div><div class="deco-circle-m"></div>
+  <div class="deco-dots">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="hero-inner">
+    <div class="fade-in">
+      <div class="hero-eyebrow"><i class="fa-solid fa-circle" style="font-size:.4rem;"></i> <span data-i18n="hero.badge">Open to Senior Business / Product Manager</span></div>
+      <h1 class="hero-name">Hoang<br><span class="brushline">Ly.</span></h1>
+      <p class="hero-tagline" data-i18n-html="hero.tagline"><strong>Turning Vision into Value</strong><span class="tagline-sub">On Strategy. On Time. On Purpose.</span></p>
+      <p class="hero-bio" data-i18n="hero.bio">Senior Business Analyst &amp; Product Manager with 6+ years across Web3, AI, enterprise software, and global operations. I define the right product precisely, align every stakeholder deliberately, and deliver on schedule — without compromise.</p>
+      <div class="hero-actions">
+        <a href="javascript:void(0)" onclick="openModal()" class="btn-coral"><i class="fa-solid fa-briefcase"></i> <span data-i18n="hero.btn1">View My Work</span></a>
+        <a href="#contact"  class="btn-outline-navy"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="hero.btn2">Contact Me</span></a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap fade-in" style="transition-delay:.2s">
+      <div class="photo-frame"><img src="photo.jpg" alt="Hoang Ly"/></div>
+      <div class="dbadge db1">
+        <div class="dbi" style="background:#EEF1FF;color:#5B6CF9;"><i class="fa-solid fa-robot"></i></div>
+        <div><div class="dbt">AI Products</div><div class="dbs">Agent · Fraud Detection</div></div>
+      </div>
+      <div class="dbadge db2">
+        <div class="dbi" style="background:#C0F0E5;color:#00A389;"><i class="fa-solid fa-cubes"></i></div>
+        <div><div class="dbt">Web3 · DeFi</div><div class="dbs">Wallet · Swap · Security</div></div>
+      </div>
+      <div class="dbadge db3">
+        <div class="dbi" style="background:#FFF0A0;color:#8A6500;"><i class="fa-solid fa-layer-group"></i></div>
+        <div><div class="dbt">Web2 SaaS</div><div class="dbs">Enterprise · B2B</div></div>
+      </div>
+      <div class="dbadge db4">
+        <div class="dbi" style="background:#FFD8CC;color:#E8431A;"><i class="fa-solid fa-industry"></i></div>
+        <div><div class="dbt">Production</div><div class="dbs">Global ops · QCD</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="st-block st1 fade-in"><div class="st-pip"></div><div class="st-num">6+</div><div class="st-lbl" data-i18n="stat.1">Years in Product &amp; BA</div></div>
+  <div class="st-block st2 fade-in" style="transition-delay:.1s"><div class="st-pip"></div><div class="st-num">5</div><div class="st-lbl" data-i18n="stat.2">AI &amp; Web3 Products Shipped</div></div>
+  <div class="st-block st3 fade-in" style="transition-delay:.2s"><div class="st-pip"></div><div class="st-num">1st</div><div class="st-lbl" data-i18n="stat.3">Wallet Health Scan in Web3</div></div>
+  <div class="st-block st4 fade-in" style="transition-delay:.3s"><div class="st-pip"></div><div class="st-num">3</div><div class="st-lbl" data-i18n="stat.4">Industries: Web3 · SaaS · Retail</div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-deco-ring"></div><div class="about-deco-dot"></div>
+  <div class="sec-in">
+    <div class="sec-tag stg-coral"><span class="pip"></span><span data-i18n="about.tag">About Me</span></div>
+    <h2 class="h2" data-i18n-html="about.title">The mind behind the <span class="h2-hollow">roadmap.</span></h2>
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <div class="big-q">"</div>
+        <p data-i18n="about.p1">I'm <strong>Hoang Ly</strong>, a Senior Business Analyst and Product Manager who believes great products are built through disciplined thinking, deep user empathy, and the courage to define things precisely before a single line of code is written.</p>
+        <p data-i18n-html="about.p2">With 6+ years across <strong>Web3, enterprise software, and global retail</strong>, I've led cross-functional teams through the full product lifecycle. At Ninety Eight (Coin98), I shipped 5 complex AI and Web3 products — including the <strong>first Wallet Health Scan feature in Web3</strong>, a 2026 industry-first that protects users at scale.</p>
+        <p data-i18n-html="about.p3">My edge: I think like a <strong>product strategist</strong> and execute like a <strong>business analyst</strong> — grounded in user needs, clear metrics, and a drive to ship things that genuinely matter.</p>
+      </div>
+      <div class="fade-in" style="transition-delay:.15s">
+        <div class="vcard"><div class="vci"><i class="fa-solid fa-compass"></i></div><div><h4 data-i18n="v1.title">Product-First Thinking</h4><p data-i18n="v1.desc">Define "what" and "why" before "how" — ensuring every feature serves a real user need and a clear business goal.</p></div></div>
+        <div class="vcard"><div class="vci"><i class="fa-solid fa-diagram-project"></i></div><div><h4 data-i18n="v2.title">Structured Execution</h4><p data-i18n="v2.desc">Detail-obsessed planning with clear scope, acceptance criteria, and dependency maps so nothing slips through.</p></div></div>
+        <div class="vcard"><div class="vci"><i class="fa-solid fa-clock-rotate-left"></i></div><div><h4 data-i18n="v3.title">Timeline Ownership</h4><p data-i18n="v3.desc">I treat deadlines as a design constraint — building timelines that teams can trust and consistently deliver against.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE SLIDER -->
+<section id="experience">
+  <div class="sec-in">
+    <div class="sec-tag stg-mint"><span class="pip"></span><span data-i18n="exp.tag">Work Experience</span></div>
+    <h2 class="h2" data-i18n-html="exp.title">Where I've built <span class="h2-hollow">and delivered.</span></h2>
+    <p class="sdesc" data-i18n="exp.desc">A track record of shipping meaningful products across fast-moving, high-impact environments.</p>
+
+    <div class="exp-timeline fade-in">
+      <div class="tl-stop active" onclick="goTo(0)"><div class="tl-dot"></div><div class="tl-co">Ninety Eight</div><div class="tl-yr">2023–2026</div></div>
+      <div class="tl-stop"        onclick="goTo(1)"><div class="tl-dot"></div><div class="tl-co">Spectos BA</div><div class="tl-yr">2022–2023</div></div>
+      <div class="tl-stop"        onclick="goTo(2)"><div class="tl-dot"></div><div class="tl-co">Spectos PM</div><div class="tl-yr">2021–2022</div></div>
+      <div class="tl-stop"        onclick="goTo(3)"><div class="tl-dot"></div><div class="tl-co">UNIQLO</div><div class="tl-yr">2019–2020</div></div>
+      <div class="tl-stop"        onclick="goTo(4)"><div class="tl-dot"></div><div class="tl-co">EY</div><div class="tl-yr">2018–2019</div></div>
+    </div>
+
+    <div class="slider-outer fade-in" style="transition-delay:.1s">
+      <div class="slider-viewport">
+        <div class="slider-track" id="sliderTrack">
+
+          <div class="exp-slide"><div class="slide-card sc-ninety">
+            <div class="slide-top"><div class="slide-title" data-i18n="s0.title">Senior Business Analyst</div><span class="slide-badge sb-mint">2023 — 2026</span></div>
+            <div class="slide-org">Ninety Eight (Coin98) · Web3 &amp; AI · Hanoi<span class="period" data-i18n="s0.period">Most Recent</span></div>
+            <ul class="slide-bullets" data-i18n-html="s0.bullets">
+              <li>Owned requirements and delivery for <strong>5 major product initiatives</strong> within an AI-first Web3 product team, driving full lifecycle from discovery through production.</li>
+              <li><strong>Cypheus Agent &amp; Anomaly Fraud Detection</strong> — Defined end-to-end specs for two proprietary in-house AI models; translated fraud patterns and user-intent signals into structured requirements across data science, engineering, and design.</li>
+              <li><strong>Stormlink (DEX Swap)</strong> — Contributed to swap algorithm development; designed success metrics and testing frameworks validating benchmarks before public release.</li>
+              <li><strong>On-chain Data Warehouse</strong> — Defined transformation rules converting raw blockchain data to structured internal datasets, eliminating third-party data costs.</li>
+              <li><strong>Wallet Health Scan (2026)</strong> — Led the <strong>first wallet health monitoring feature in Web3</strong>; a landmark security-first release positioning Coin98 as a user-safety leader.</li>
+            </ul>
+          </div></div>
+
+          <div class="exp-slide"><div class="slide-card sc-spba">
+            <div class="slide-top"><div class="slide-title" data-i18n="s1.title">Business Analyst</div><span class="slide-badge sb-lav">Oct 2022 — Apr 2023</span></div>
+            <div class="slide-org">Spectos GmbH · Enterprise Software · Hanoi</div>
+            <ul class="slide-bullets" data-i18n-html="s1.bullets">
+              <li>Partnered with Product Owners and Project Managers to analyze complex business requirements and convert them into precise IT solution specifications for enterprise software implementation.</li>
+              <li>Produced structured BRDs, detailed user stories, and acceptance criteria that aligned cross-functional stakeholders and significantly reduced rework during development cycles.</li>
+              <li>Served as the critical bridge between business units and technical teams, ensuring solution designs remained grounded in operational realities and user needs throughout delivery.</li>
+            </ul>
+          </div></div>
+
+          <div class="exp-slide"><div class="slide-card sc-sppm">
+            <div class="slide-top"><div class="slide-title" data-i18n="s2.title">Project Management Executive</div><span class="slide-badge sb-lav2">Mar 2021 — Oct 2022</span></div>
+            <div class="slide-org">Spectos GmbH · Enterprise Software · Hanoi</div>
+            <ul class="slide-bullets" data-i18n-html="s2.bullets">
+              <li>Managed end-to-end delivery of IT projects by coordinating internal resources and third-party vendors — from feasibility study through UAT and go-live.</li>
+              <li>Developed comprehensive project plans covering scope, schedule, budget, resources, and quality standards, ensuring on-time and within-budget delivery across all active projects.</li>
+              <li>Acted as primary stakeholder liaison — conducting structured requirements discovery and proactively resolving scope changes to protect delivery confidence.</li>
+              <li>Partnered with development and QA teams to enforce quality gates prior to customer handover, maintaining a strong post-delivery satisfaction record.</li>
+            </ul>
+          </div></div>
+
+          <div class="exp-slide"><div class="slide-card sc-uniqlo">
+            <div class="slide-top"><div class="slide-title" data-i18n="s3.title">Production Management Executive</div><span class="slide-badge sb-yellow">Aug 2019 — Oct 2020</span></div>
+            <div class="slide-org">UNIQLO · Retail &amp; Manufacturing · Ho Chi Minh City</div>
+            <ul class="slide-bullets" data-i18n-html="s3.bullets">
+              <li>Oversaw end-to-end garment production across manufacturing partners in <strong>Vietnam, Cambodia, and Thailand</strong> — managing delivery schedules, production lines, and cross-border logistics simultaneously.</li>
+              <li>Implemented QC frameworks from sample through bulk shipment; conducted factory audits and negotiated with suppliers to enforce brand quality and compliance standards.</li>
+              <li>Analyzed in-house factory data for QCD (Quality, Cost, Delivery) performance tracking, surfacing actionable insights that drove continuous production improvement.</li>
+            </ul>
+          </div></div>
+
+          <div class="exp-slide"><div class="slide-card sc-ey">
+            <div class="slide-top"><div class="slide-title" data-i18n="s4.title">Audit Assurance Intern</div><span class="slide-badge sb-coral">Dec 2018 — Mar 2019</span></div>
+            <div class="slide-org">EY (Ernst &amp; Young) · Professional Services · Hanoi</div>
+            <ul class="slide-bullets" data-i18n-html="s4.bullets">
+              <li>Supported audit engagements for enterprise clients — reviewing financial statements and preparing compliance documentation in accordance with industry audit standards.</li>
+              <li>Built productive client-facing relationships, demonstrating strong analytical precision and a commitment to delivering accurate, insightful audit outputs on tight timelines.</li>
+            </ul>
+          </div></div>
+
+        </div>
+      </div>
+      <button class="slider-arrow arrow-prev" onclick="goTo(cur-1)"><i class="fa-solid fa-arrow-left"></i></button>
+      <button class="slider-arrow arrow-next" onclick="goTo(cur+1)"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+    <div class="slider-dots" id="sliderDots">
+      <button class="sdot active" onclick="goTo(0)"></button>
+      <button class="sdot" onclick="goTo(1)"></button>
+      <button class="sdot" onclick="goTo(2)"></button>
+      <button class="sdot" onclick="goTo(3)"></button>
+      <button class="sdot" onclick="goTo(4)"></button>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="sec-in">
+    <div class="sec-tag stg-lav"><span class="pip"></span><span data-i18n="sk.tag">Skills &amp; Tools</span></div>
+    <h2 class="h2" data-i18n-html="sk.title">The full <span class="h2-hollow">toolkit.</span></h2>
+    <p class="sdesc" data-i18n="sk.desc">Across product strategy, business analysis, and delivery — the skills that make things ship.</p>
+    <div class="skills-grid">
+      <div class="sg fade-in"><div class="sg-head"><div class="sg-ic"><i class="fa-solid fa-map"></i></div><div class="sg-title" data-i18n="sg1">Product Strategy</div></div><div class="stags"><span class="stag h">Product Roadmapping</span><span class="stag h">OKR Frameworks</span><span class="stag">Vision &amp; Strategy</span><span class="stag">Go-to-Market</span><span class="stag">Competitive Analysis</span><span class="stag">Market Research</span><span class="stag">Pricing Strategy</span></div></div>
+      <div class="sg fade-in" style="transition-delay:.07s"><div class="sg-head"><div class="sg-ic"><i class="fa-solid fa-file-lines"></i></div><div class="sg-title" data-i18n="sg2">Business Analysis</div></div><div class="stags"><span class="stag h">PRD / BRD Writing</span><span class="stag h">User Story Mapping</span><span class="stag">Requirements Gathering</span><span class="stag">Gap Analysis</span><span class="stag">Process Mapping</span><span class="stag">Acceptance Criteria</span><span class="stag">Use Case Design</span></div></div>
+      <div class="sg fade-in" style="transition-delay:.14s"><div class="sg-head"><div class="sg-ic"><i class="fa-solid fa-users"></i></div><div class="sg-title" data-i18n="sg3">Execution &amp; Delivery</div></div><div class="stags"><span class="stag h">Agile / Scrum</span><span class="stag h">Stakeholder Mgmt</span><span class="stag">Sprint Planning</span><span class="stag">Backlog Prioritization</span><span class="stag">Cross-functional Leadership</span><span class="stag">Risk Management</span><span class="stag">Kanban</span></div></div>
+      <div class="sg fade-in" style="transition-delay:.21s"><div class="sg-head"><div class="sg-ic"><i class="fa-solid fa-magnifying-glass-chart"></i></div><div class="sg-title" data-i18n="sg4">Research &amp; Data</div></div><div class="stags"><span class="stag h">User Research</span><span class="stag h">SQL</span><span class="stag">A/B Testing</span><span class="stag">Funnel Analysis</span><span class="stag">Cohort Analysis</span><span class="stag">Google Analytics</span><span class="stag">Mixpanel</span></div></div>
+      <div class="sg fade-in" style="transition-delay:.28s"><div class="sg-head"><div class="sg-ic"><i class="fa-solid fa-screwdriver-wrench"></i></div><div class="sg-title" data-i18n="sg5">Tools &amp; Platforms</div></div><div class="stags"><span class="stag h">Jira</span><span class="stag h">Figma</span><span class="stag">Confluence</span><span class="stag">Notion</span><span class="stag">Miro</span><span class="stag">Trello</span><span class="stag">Tableau</span><span class="stag">Slack</span></div></div>
+      <div class="sg fade-in" style="transition-delay:.35s"><div class="sg-head"><div class="sg-ic"><i class="fa-solid fa-robot"></i></div><div class="sg-title" data-i18n="sg6">AI &amp; Web3</div></div><div class="stags"><span class="stag h">AI / ML Product PM</span><span class="stag h">Web3 · DeFi</span><span class="stag">Blockchain Products</span><span class="stag">Smart Contract UX</span><span class="stag">Prompt Engineering</span><span class="stag">Design Thinking</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="sec-in">
+    <div class="sec-tag stg-navy"><span class="pip"></span><span data-i18n="pj.tag">Featured Projects</span></div>
+    <h2 class="h2" data-i18n-html="pj.title">Work that moved <span class="h2-hollow">the needle.</span></h2>
+    <p class="sdesc" data-i18n="pj.desc">Key initiatives I owned end-to-end — from problem definition to production release.</p>
+    <div class="proj-grid">
+      <div class="proj-card pc1 fade-in">
+        <div class="pc-hd">
+          <div class="pc-type"><i class="fa-solid fa-robot"></i> <span data-i18n="p1.type">AI Agent · Web3</span></div>
+          <div class="pc-name">Cypheus Agent</div>
+          <div class="pc-org" data-i18n="p1.org">Coin98 / Ninety Eight · 2025 Key Release</div>
+        </div>
+        <div class="pc-bd">
+          <div class="pc-lbl" data-i18n="lbl.problem">The Problem</div>
+          <p data-i18n="p1.problem">Web3 users faced fragmented, complex on-chain interactions with no intelligent layer to guide decisions — leading to high drop-off and low adoption within Coin98 Super Wallet.</p>
+          <div class="pc-lbl" data-i18n="lbl.role">My Role &amp; Approach</div>
+          <p data-i18n="p1.role">Led full lifecycle as Senior BA: defined core AI agent capabilities, authored detailed PRDs, and coordinated with data scientists and engineers to build an in-house model. Managed timeline milestones and translated ML outputs into user-facing feature specs.</p>
+          <div class="pc-lbl" data-i18n="lbl.impact">Impact</div>
+          <div class="chips"><span class="chip" data-i18n="p1.c1">🚀 Shipped on Schedule</span><span class="chip" data-i18n="p1.c2">🤖 In-house AI Model</span><span class="chip">[UPDATE metric]</span></div>
+        </div>
+        <div class="pc-ft"><span class="tpill">AI / ML</span><span class="tpill">Web3</span><span class="tpill">PRD</span><span class="tpill">Agile</span></div>
+      </div>
+      <div class="proj-card pc2 fade-in" style="transition-delay:.12s">
+        <div class="pc-hd">
+          <div class="pc-type"><i class="fa-solid fa-shield-halved"></i> <span data-i18n="p2.type">Fraud Detection · AI</span></div>
+          <div class="pc-name">Anomaly Fraud Detection</div>
+          <div class="pc-org" data-i18n="p2.org">Coin98 Super Wallet · Security Product</div>
+        </div>
+        <div class="pc-bd">
+          <div class="pc-lbl" data-i18n="lbl.problem">The Problem</div>
+          <p data-i18n="p2.problem">Rapid growth of Coin98 Super Wallet exposed users to increasing on-chain fraud with no automated detection layer — creating trust and safety risks at scale.</p>
+          <div class="pc-lbl" data-i18n="lbl.role">My Role &amp; Approach</div>
+          <p data-i18n="p2.role">Defined the product vision and requirements for an in-house anomaly detection model, working alongside data science to translate fraud patterns into model training signals. Managed delivery balancing false-positive rates against user experience.</p>
+          <div class="pc-lbl" data-i18n="lbl.impact">Impact</div>
+          <div class="chips"><span class="chip" data-i18n="p2.c1">🛡️ Real-time Detection Live</span><span class="chip" data-i18n="p2.c2">🔬 In-house — No 3rd Party</span><span class="chip">[UPDATE metric]</span></div>
+        </div>
+        <div class="pc-ft"><span class="tpill">Fraud Detection</span><span class="tpill">AI / ML</span><span class="tpill">DeFi</span><span class="tpill">Security PM</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="sec-in">
+    <div class="sec-tag stg-yw"><span class="pip"></span><span data-i18n="ct.tag">Get In Touch</span></div>
+    <h2 class="h2" data-i18n-html="ct.title">Let's build something<br>worth shipping.</h2>
+    <p class="sdesc" data-i18n="ct.desc">Open to Senior PM / BA roles where product thinking, structured execution, and meaningful impact matter. Let's talk.</p>
+    <div class="clinks contact-actions">
+      <a href="mailto:lyhuonghoang.lhh@gmail.com?subject=Opportunity%20for%20Hoang%20Ly%20%E2%80%94%20Senior%20BA%20%2F%20PM" class="clink"><i class="fa-solid fa-envelope"></i> <span data-i18n="ct.email">Email Me</span></a>
+      <a href="https://www.linkedin.com/in/ly-huong-hoang/" target="_blank" class="clink"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      <a href="tel:+84975161797" class="clink"><i class="fa-solid fa-phone"></i> +84 975 161 797</a>
+      <a href="b28a27c55786fed8a797" download class="clink"><i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="ct.cv">Download CV</span></a>
+      <div class="clink" style="cursor:default; pointer-events:none; opacity:.75;"><i class="fa-solid fa-location-dot"></i> <span data-i18n="ct.location">HCM · Remote / Hybrid</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Hoang Ly &nbsp;·&nbsp; Senior BA &amp; Product Manager</footer>
+
+<!-- ══ CASE STUDY MODAL ══ -->
+<div class="modal-overlay" id="csModal" onclick="handleOverlayClick(event)">
+  <div class="modal-box">
+    <div class="modal-topbar">
+      <div class="modal-tabs" id="modalTabs"></div>
+      <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="cs-wrap">
+        <div class="cs-sidebar">
+          <div class="cs-meta" id="csMeta"></div>
+          <div class="cs-nav-hint" id="csHint"></div>
+        </div>
+        <div class="cs-main" id="csMain"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ─── TRANSLATIONS ─── */
+const T = {
+  en: {
+    'nav.about':'About','nav.exp':'Experience','nav.skills':'Skills','nav.projects':'Projects','nav.contact':'Contact','nav.cta':"Let's Connect",
+    'hero.badge':'Open to Senior Business / Product Manager',
+    'hero.tagline':'<strong>Turning Vision into Value</strong><span class="tagline-sub">On Strategy. On Time. On Purpose.</span>',
+    'hero.bio':'Senior Business Analyst & Product Manager with 6+ years across Web3, AI, enterprise software, and global operations. I define the right product precisely, align every stakeholder deliberately, and deliver on schedule — without compromise.',
+    'hero.btn1':'View My Work','hero.btn2':'Contact Me',
+    'stat.1':'Years in Product & BA','stat.2':'AI & Web3 Products Shipped','stat.3':'Wallet Health Scan in Web3','stat.4':'Industries: Web3 · SaaS · Retail',
+    'about.tag':'About Me',
+    'about.title':'The mind behind the <span class="h2-hollow">roadmap.</span>',
+    'about.p1':"I'm Hoang Ly, a Senior Business Analyst and Product Manager who believes great products are built through disciplined thinking, deep user empathy, and the courage to define things precisely before a single line of code is written.",
+    'about.p2':'With 6+ years across <strong>Web3, enterprise software, and global retail</strong>, I\'ve led cross-functional teams through the full product lifecycle. At Ninety Eight (Coin98), I shipped 5 complex AI and Web3 products — including the <strong>first Wallet Health Scan feature in Web3</strong>, a 2026 industry-first that protects users at scale.',
+    'about.p3':'My edge: I think like a <strong>product strategist</strong> and execute like a <strong>business analyst</strong> — grounded in user needs, clear metrics, and a drive to ship things that genuinely matter.',
+    'v1.title':'Product-First Thinking','v1.desc':'Define "what" and "why" before "how" — ensuring every feature serves a real user need and a clear business goal.',
+    'v2.title':'Structured Execution','v2.desc':'Detail-obsessed planning with clear scope, acceptance criteria, and dependency maps so nothing slips through.',
+    'v3.title':'Timeline Ownership','v3.desc':'I treat deadlines as a design constraint — building timelines that teams can trust and consistently deliver against.',
+    'exp.tag':'Work Experience',
+    'exp.title':'Where I\'ve built <span class="h2-hollow">and delivered.</span>',
+    'exp.desc':'A track record of shipping meaningful products across fast-moving, high-impact environments.',
+    's0.title':'Senior Business Analyst','s0.period':'Most Recent',
+    's0.bullets':'<li>Owned requirements and delivery for <strong>5 major product initiatives</strong> within an AI-first Web3 product team, driving full lifecycle from discovery through production.</li><li><strong>Cypheus Agent & Anomaly Fraud Detection</strong> — Defined end-to-end specs for two proprietary in-house AI models; translated fraud patterns and user-intent signals into structured requirements across data science, engineering, and design.</li><li><strong>Stormlink (DEX Swap)</strong> — Contributed to swap algorithm development; designed success metrics and testing frameworks validating benchmarks before public release.</li><li><strong>On-chain Data Warehouse</strong> — Defined transformation rules converting raw blockchain data to structured internal datasets, eliminating third-party data costs.</li><li><strong>Wallet Health Scan (2026)</strong> — Led the <strong>first wallet health monitoring feature in Web3</strong>; a landmark security-first release positioning Coin98 as a user-safety leader.</li>',
+    's1.title':'Business Analyst',
+    's1.bullets':'<li>Partnered with Product Owners and Project Managers to analyze complex business requirements and convert them into precise IT solution specifications for enterprise software implementation.</li><li>Produced structured BRDs, detailed user stories, and acceptance criteria that aligned cross-functional stakeholders and significantly reduced rework during development cycles.</li><li>Served as the critical bridge between business units and technical teams, ensuring solution designs remained grounded in operational realities and user needs throughout delivery.</li>',
+    's2.title':'Project Management Executive',
+    's2.bullets':'<li>Managed end-to-end delivery of IT projects by coordinating internal resources and third-party vendors — from feasibility study through UAT and go-live.</li><li>Developed comprehensive project plans covering scope, schedule, budget, resources, and quality standards, ensuring on-time and within-budget delivery.</li><li>Acted as primary stakeholder liaison — conducting structured requirements discovery and proactively resolving scope changes to protect delivery confidence.</li><li>Partnered with development and QA teams to enforce quality gates prior to customer handover.</li>',
+    's3.title':'Production Management Executive',
+    's3.bullets':'<li>Oversaw end-to-end garment production across manufacturing partners in <strong>Vietnam, Cambodia, and Thailand</strong> — managing delivery schedules, production lines, and cross-border logistics simultaneously.</li><li>Implemented QC frameworks from sample through bulk shipment; conducted factory audits and negotiated with suppliers to enforce brand quality and compliance standards.</li><li>Analyzed in-house factory data for QCD (Quality, Cost, Delivery) performance tracking, surfacing actionable insights that drove continuous production improvement.</li>',
+    's4.title':'Audit Assurance Intern',
+    's4.bullets':'<li>Supported audit engagements for enterprise clients — reviewing financial statements and preparing compliance documentation in accordance with industry audit standards.</li><li>Built productive client-facing relationships, demonstrating strong analytical precision and a commitment to delivering accurate audit outputs on tight timelines.</li>',
+    'sk.tag':'Skills & Tools','sk.title':'The full <span class="h2-hollow">toolkit.</span>','sk.desc':'Across product strategy, business analysis, and delivery — the skills that make things ship.',
+    'sg1':'Product Strategy','sg2':'Business Analysis','sg3':'Execution & Delivery','sg4':'Research & Data','sg5':'Tools & Platforms','sg6':'AI & Web3',
+    'pj.tag':'Featured Projects','pj.title':'Work that moved <span class="h2-hollow">the needle.</span>','pj.desc':'Key initiatives I owned end-to-end — from problem definition to production release.',
+    'p1.type':'AI Agent · Web3','p1.org':'Coin98 / Ninety Eight · 2025 Key Release',
+    'p1.problem':'Web3 users faced fragmented, complex on-chain interactions with no intelligent layer to guide decisions — leading to high drop-off and low adoption within Coin98 Super Wallet.',
+    'p1.role':'Led full lifecycle as Senior BA: defined core AI agent capabilities, authored detailed PRDs, and coordinated with data scientists and engineers to build an in-house model. Managed timeline milestones and translated ML outputs into user-facing feature specs.',
+    'p1.c1':'🚀 Shipped on Schedule','p1.c2':'🤖 In-house AI Model',
+    'p2.type':'Fraud Detection · AI','p2.org':'Coin98 Super Wallet · Security Product',
+    'p2.problem':'Rapid growth of Coin98 Super Wallet exposed users to increasing on-chain fraud with no automated detection layer — creating trust and safety risks at scale.',
+    'p2.role':'Defined the product vision and requirements for an in-house anomaly detection model, working alongside data science to translate fraud patterns into model training signals. Managed delivery balancing false-positive rates against user experience.',
+    'p2.c1':'🛡️ Real-time Detection Live','p2.c2':'🔬 In-house — No 3rd Party',
+    'lbl.problem':'The Problem','lbl.role':'My Role & Approach','lbl.impact':'Impact',
+    'ct.tag':'Get In Touch','ct.title':'Let\'s build something<br>worth shipping.','ct.desc':'Open to Senior PM / BA roles where product thinking, structured execution, and meaningful impact matter. Let\'s talk.','ct.email':'Email Me','ct.cv':'Download CV','ct.location':'HCM · Remote / Hybrid'
+  },
+  vi: {
+    'nav.about':'Giới thiệu','nav.exp':'Kinh nghiệm','nav.skills':'Kỹ năng','nav.projects':'Dự án','nav.contact':'Liên hệ','nav.cta':'Kết nối ngay',
+    'hero.badge':'Sẵn sàng cho vị trí Senior PM / BA',
+    'hero.tagline':'<strong>Biến Tầm Nhìn Thành Giá Trị</strong><span class="tagline-sub">— Đúng Chiến Lược. Đúng Thời Hạn. Đúng Mục Đích.</span>',
+    'hero.bio':'Senior Business Analyst & Product Manager với 6+ năm kinh nghiệm trong Web3, AI, phần mềm doanh nghiệp và vận hành toàn cầu. Tôi xác định đúng sản phẩm, đồng bộ mọi bên liên quan và giao đúng hạn — không thỏa hiệp.',
+    'hero.btn1':'Xem Dự Án','hero.btn2':'Liên Hệ',
+    'stat.1':'Năm kinh nghiệm BA & PM','stat.2':'Sản phẩm AI & Web3 đã ship','stat.3':'Tính năng đầu tiên trong Web3','stat.4':'Ngành: Web3 · SaaS · Bán lẻ',
+    'about.tag':'Giới Thiệu',
+    'about.title':'Người đứng sau <span class="h2-hollow">lộ trình sản phẩm.</span>',
+    'about.p1':'Tôi là Hoang Ly, Senior Business Analyst và Product Manager với niềm tin rằng sản phẩm tốt được xây dựng từ tư duy kỷ luật, sự đồng cảm sâu sắc với người dùng, và can đảm để định nghĩa rõ ràng mọi thứ trước khi viết dòng code đầu tiên.',
+    'about.p2':'Với 6+ năm kinh nghiệm trong <strong>Web3, phần mềm doanh nghiệp và bán lẻ toàn cầu</strong>, tôi đã dẫn dắt các nhóm đa chức năng qua toàn bộ vòng đời sản phẩm. Tại Ninety Eight (Coin98), tôi đã ship 5 sản phẩm AI và Web3 phức tạp — bao gồm <strong>tính năng Wallet Health Scan đầu tiên trong Web3</strong>, cột mốc 2026 bảo vệ người dùng ở quy mô lớn.',
+    'about.p3':'Điểm mạnh của tôi: tư duy như một <strong>chiến lược gia sản phẩm</strong> và thực thi như một <strong>business analyst</strong> — luôn bám sát nhu cầu người dùng, số liệu rõ ràng và khát vọng ship những thứ thực sự có ý nghĩa.',
+    'v1.title':'Tư Duy Sản Phẩm Đầu Tiên','v1.desc':'Xác định "cái gì" và "tại sao" trước "như thế nào" — đảm bảo mỗi tính năng phục vụ nhu cầu thực và mục tiêu kinh doanh rõ ràng.',
+    'v2.title':'Thực Thi Có Cấu Trúc','v2.desc':'Lập kế hoạch tỉ mỉ với scope, acceptance criteria và bản đồ phụ thuộc rõ ràng để không có gì bị bỏ sót.',
+    'v3.title':'Làm Chủ Timeline','v3.desc':'Tôi coi deadline như một ràng buộc thiết kế — xây dựng timeline mà nhóm có thể tin tưởng và nhất quán deliver.',
+    'exp.tag':'Kinh Nghiệm',
+    'exp.title':'Nơi tôi xây dựng <span class="h2-hollow">& giao sản phẩm.</span>',
+    'exp.desc':'Hành trình giao sản phẩm có giá trị thực trong các môi trường nhanh và áp lực cao.',
+    's0.title':'Senior Business Analyst','s0.period':'Gần nhất',
+    's0.bullets':'<li>Chịu trách nhiệm requirements và delivery cho <strong>5 sáng kiến sản phẩm lớn</strong> trong nhóm AI-first Web3, từ discovery đến production.</li><li><strong>Cypheus Agent & Anomaly Fraud Detection</strong> — Xác định đặc tả đầu cuối cho hai mô hình AI in-house; chuyển dịch các mẫu gian lận và tín hiệu ý định người dùng thành requirements có cấu trúc xuyên suốt data science, kỹ thuật và thiết kế.</li><li><strong>Stormlink (DEX Swap)</strong> — Đóng góp phát triển thuật toán swap; thiết kế chỉ số thành công và khung kiểm thử end-to-end trước khi ra mắt.</li><li><strong>On-chain Data Warehouse</strong> — Xác định quy tắc chuyển đổi dữ liệu blockchain thô thành datasets nội bộ, loại bỏ phụ thuộc dịch vụ dữ liệu bên thứ ba.</li><li><strong>Wallet Health Scan (2026)</strong> — Dẫn dắt định nghĩa <strong>tính năng giám sát sức khỏe ví đầu tiên trong Web3</strong>; bản phát hành bảo mật tiên phong định vị Coin98 là nền tảng bảo vệ người dùng hàng đầu.</li>',
+    's1.title':'Business Analyst',
+    's1.bullets':'<li>Phối hợp chặt chẽ với Product Owner và Project Manager để phân tích yêu cầu nghiệp vụ phức tạp và chuyển hóa thành đặc tả giải pháp IT chính xác cho triển khai phần mềm doanh nghiệp.</li><li>Sản xuất BRD có cấu trúc, user story chi tiết và acceptance criteria giúp đồng bộ stakeholders và giảm đáng kể rework trong vòng phát triển.</li><li>Đóng vai trò cầu nối quan trọng giữa đơn vị kinh doanh và nhóm kỹ thuật, đảm bảo giải pháp thiết kế bám sát thực tế vận hành và nhu cầu người dùng.</li>',
+    's2.title':'Project Management Executive',
+    's2.bullets':'<li>Quản lý delivery end-to-end các dự án IT bằng cách phối hợp nội bộ và nhà thầu bên ngoài — từ nghiên cứu khả thi đến UAT và go-live.</li><li>Phát triển kế hoạch dự án toàn diện bao gồm scope, schedule, ngân sách, nhân lực và tiêu chuẩn chất lượng, đảm bảo giao đúng hạn và trong ngân sách.</li><li>Là đầu mối liên lạc chính với stakeholders — thực hiện discovery yêu cầu có cấu trúc và chủ động giải quyết thay đổi scope để bảo vệ tiến độ.</li><li>Phối hợp với nhóm dev và QA để thực thi cổng chất lượng trước khi bàn giao khách hàng.</li>',
+    's3.title':'Production Management Executive',
+    's3.bullets':'<li>Giám sát vận hành sản xuất hàng may mặc đầu cuối tại đối tác nhà máy ở <strong>Việt Nam, Campuchia và Thái Lan</strong> — quản lý đồng thời lịch giao hàng, dây chuyền sản xuất và logistics xuyên biên giới.</li><li>Triển khai khung QC từ giai đoạn mẫu đến lô hàng bulk; kiểm tra nhà máy và đàm phán với nhà cung cấp để thực thi tiêu chuẩn chất lượng thương hiệu.</li><li>Phân tích dữ liệu nhà máy nội bộ cho theo dõi hiệu suất QCD (Chất lượng, Chi phí, Giao hàng), cung cấp insights thúc đẩy cải tiến sản xuất liên tục.</li>',
+    's4.title':'Thực Tập Sinh Kiểm Toán',
+    's4.bullets':'<li>Hỗ trợ các hợp đồng kiểm toán cho khách hàng doanh nghiệp — rà soát báo cáo tài chính và chuẩn bị tài liệu tuân thủ theo chuẩn ngành.</li><li>Xây dựng mối quan hệ hiệu quả với phía khách hàng, thể hiện sự chính xác phân tích và cam kết giao kết quả kiểm toán chất lượng trong thời hạn chặt chẽ.</li>',
+    'sk.tag':'Kỹ Năng & Công Cụ','sk.title':'Bộ công cụ <span class="h2-hollow">toàn diện.</span>','sk.desc':'Từ chiến lược sản phẩm, phân tích nghiệp vụ đến quản lý delivery — những kỹ năng giúp mọi thứ được ship.',
+    'sg1':'Chiến Lược Sản Phẩm','sg2':'Phân Tích Nghiệp Vụ','sg3':'Thực Thi & Delivery','sg4':'Nghiên Cứu & Dữ Liệu','sg5':'Công Cụ & Nền Tảng','sg6':'AI & Web3',
+    'pj.tag':'Dự Án Nổi Bật','pj.title':'Công việc tạo ra <span class="h2-hollow">kết quả thực.</span>','pj.desc':'Các sáng kiến chủ chốt tôi sở hữu từ đầu đến cuối — từ định nghĩa vấn đề đến khi ra mắt.',
+    'p1.type':'AI Agent · Web3','p1.org':'Coin98 / Ninety Eight · Phát hành 2025',
+    'p1.problem':'Người dùng Web3 đối mặt với tương tác on-chain phân mảnh, phức tạp mà không có lớp thông minh nào để hỗ trợ quyết định — dẫn đến tỷ lệ drop-off cao trong hệ sinh thái Coin98 Super Wallet.',
+    'p1.role':'Dẫn dắt toàn bộ vòng đời với tư cách Senior BA: xác định khả năng cốt lõi của AI agent, viết PRD chi tiết, và phối hợp data scientist và kỹ sư để xây dựng mô hình AI nội bộ. Quản lý cột mốc timeline và chuyển dịch đầu ra ML thành đặc tả tính năng cho người dùng.',
+    'p1.c1':'🚀 Giao Đúng Hạn','p1.c2':'🤖 Mô Hình AI Nội Bộ',
+    'p2.type':'Phát Hiện Gian Lận · AI','p2.org':'Coin98 Super Wallet · Sản Phẩm Bảo Mật',
+    'p2.problem':'Sự tăng trưởng nhanh của Coin98 Super Wallet khiến người dùng đối mặt với nguy cơ gian lận on-chain ngày càng tăng mà không có lớp phát hiện tự động — tạo ra rủi ro niềm tin ở quy mô lớn.',
+    'p2.role':'Xác định tầm nhìn sản phẩm và requirements cho mô hình phát hiện bất thường nội bộ, phối hợp với data science để chuyển dịch các mẫu gian lận thành tín hiệu huấn luyện mô hình. Quản lý delivery cân bằng giữa false positive và trải nghiệm người dùng.',
+    'p2.c1':'🛡️ Phát Hiện Thời Gian Thực','p2.c2':'🔬 Mô Hình Nội Bộ — Không Bên Thứ 3',
+    'lbl.problem':'Vấn Đề','lbl.role':'Vai Trò & Cách Tiếp Cận','lbl.impact':'Kết Quả',
+    'ct.tag':'Liên Hệ','ct.title':'Cùng tạo ra điều gì đó<br>xứng đáng được ship.','ct.desc':'Sẵn sàng cho các vị trí Senior PM / BA nơi tư duy sản phẩm, thực thi bài bản và tác động thực sự được đề cao. Hãy nói chuyện.','ct.email':'Gửi Email','ct.cv':'Tải CV','ct.location':'HCM · Remote / Hybrid'
+  }
+};
+
+/* ─── CASE STUDIES DATA ─── */
+const CASES = {
+  en: [
+    {
+      tag: 'AI Agent · Web3',
+      name: 'Cypheus Agent',
+      org: 'Ninety Eight (Coin98) · 2025',
+      color: '#00A389',
+      tags: ['AI / ML','Web3','PRD','In-house Model','Agile'],
+      challenge: `Coin98 Super Wallet's millions of users were abandoning complex on-chain actions mid-flow. The wallet had strong infrastructure, but users lacked an intelligent layer to navigate DeFi confidently — leading to high drop-off, low feature adoption, and rising support tickets around on-chain complexity.`,
+      approach: [
+        'Conducted Jobs-to-be-Done interviews with 30+ power users to map top friction points across swap, bridge, stake, and portfolio review flows',
+        'Mapped 5 core agent intents (swap guidance, bridge routing, staking advisory, portfolio insight, risk alert) via user story mapping sessions',
+        'Ran Build vs Buy analysis: evaluated 3rd-party LLM APIs vs in-house model across cost, latency, Web3 context, and data privacy dimensions',
+        'Authored 47-story PRD with RICE-prioritized backlog; defined acceptance criteria and model evaluation benchmarks with data science team',
+        'Coordinated 3 cross-functional squads (ML, backend, UX) across 4 sprints with bi-weekly stakeholder demos'
+      ],
+      decisions: [
+        { q: 'Build in-house model vs 3rd-party API (GPT/Claude)?', a: 'Build in-house.', why: 'At wallet scale, per-token API costs compounded into 7-figure annual cost. In-house gave us Web3-specific training data control, lower latency, and no external data dependency for sensitive wallet transactions.' },
+        { q: 'Full autonomous agent vs conversational assistant for MVP?', a: 'Conversational assistant first.', why: 'Autonomous execution of on-chain actions carries irreversible financial risk. Starting conversational builds user trust and generates training data for autonomous features in v2 — a deliberate trust-before-autonomy tradeoff.' },
+        { q: 'Scope: all DeFi actions vs top 5 intents?', a: 'Top 5 intents only for MVP.', why: 'RICE scoring showed the top 5 intents covered 80% of on-chain friction. Shipping a focused, high-quality experience beats a broad, mediocre one — especially for an AI feature where trust is earned slowly.' }
+      ],
+      outcomes: [
+        { val: '✅ On-time', lbl: '2025 Key Release Delivered', cls: 'oc-mint' },
+        { val: '🤖 In-house', lbl: 'Proprietary AI Model Built', cls: 'oc-navy' },
+        { val: '5 Intents', lbl: 'Shipped in MVP Scope', cls: 'oc-mint' },
+        { val: '0', lbl: 'Third-party LLM Dependency', cls: 'oc-coral' }
+      ]
+    },
+    {
+      tag: 'Fraud Detection · AI',
+      name: 'Anomaly Fraud Detection',
+      org: 'Ninety Eight (Coin98) · 2025',
+      color: '#E8431A',
+      tags: ['AI / ML','Security','Fraud Detection','Web3','UX'],
+      challenge: `As Coin98's user base scaled, on-chain fraud — phishing contracts, approval drainers, spoofed tokens — grew proportionally. Without automated detection, the team relied on manual reporting: funds were already lost by the time a case was flagged. Users losing money = trust loss = churn.`,
+      approach: [
+        'Built fraud taxonomy from incident reports and Web3 threat intelligence: identified 6 primary attack vectors (drainer contracts, spoofed approvals, rug pulls, honeypots, flash loan attacks, address poisoning)',
+        'Worked with data science to engineer 23 on-chain signal features for model training: contract age, approval pattern, blacklist signals, transaction velocity, token metadata anomalies',
+        'Defined detection threshold strategy: target false positive rate <3% to avoid alert fatigue, while maximising detection coverage of known patterns',
+        'Designed warning UX with "Proceed Anyway" option — respecting Web3 user autonomy while surfacing risk context clearly',
+        'Defined feedback loop: flagged transactions reviewed weekly to retrain model on new fraud patterns'
+      ],
+      decisions: [
+        { q: 'Real-time inference vs batch detection?', a: 'Real-time, at transaction signing.', why: 'Batch detection arrives too late — funds move in seconds. Real-time adds ~150ms latency per transaction but the safety value outweighs the UX cost. Benchmarked: users tolerate up to 300ms without friction.' },
+        { q: 'Hard block vs warning with override?', a: 'Warning + "Proceed Anyway" option.', why: 'Hard blocking legitimate transactions erodes trust faster than missed fraud. Web3 users need autonomy. A clear, contextual warning with supporting data (why it\'s risky) drives better decisions without creating liability for false positives.' },
+        { q: 'In-house model vs 3rd-party blacklist API?', a: 'In-house model + curated blacklist as feature input.', why: 'Blacklist APIs only catch known-bad addresses — they miss novel attack patterns. An in-house model trained on behavioural signals detects new fraud variants. We used blacklists as one of 23 features, not the sole detection layer.' }
+      ],
+      outcomes: [
+        { val: '⚡ Live', lbl: 'Real-time Detection at Signing', cls: 'oc-coral' },
+        { val: '6', lbl: 'Attack Vectors Covered', cls: 'oc-navy' },
+        { val: '23', lbl: 'On-chain Signal Features', cls: 'oc-coral' },
+        { val: '<3%', lbl: 'Target False Positive Rate', cls: 'oc-mint' }
+      ]
+    },
+    {
+      tag: 'Security Product · Web3 First',
+      name: 'Wallet Health Scan',
+      org: 'Ninety Eight (Coin98) · 2026 Key Release',
+      color: '#6B4BC4',
+      tags: ['Product Discovery','Zero-to-One','Security','UX','Web3'],
+      challenge: `Web3 users accumulate invisible risk over time: old contract approvals that remain active, dust tokens from airdrop scams, high-risk protocol connections. No product in the industry had tackled proactive wallet security auditing. We had no benchmark to copy — every definition had to be built from first principles.`,
+      approach: [
+        'Zero-to-one discovery: 3-week research sprint combining user interviews, on-chain data analysis, and security literature review to define "wallet health" from scratch',
+        'User research finding: 78% of surveyed users did not know token approvals persist after use — revealing a fundamental education gap that the product must close, not assume',
+        'Defined 4 Health Dimensions via affinity mapping of risk signals: Approval Risk, Asset Concentration, Activity Anomaly, Protocol Exposure',
+        'Built weighted scoring algorithm (0–100) with data science: each dimension contributes to overall health score with risk-adjusted weights',
+        'Designed education-first UX principle: every flagged issue surfaces a plain-language explanation + one-click resolution action (revoke, swap, hide)',
+        'Conducted 3 rounds of prototype testing with 15 users; iterated on score presentation and action clarity before engineering handoff'
+      ],
+      decisions: [
+        { q: 'Numeric health score (0–100) vs categorical (Safe / At Risk / Danger)?', a: 'Numeric score (0–100).', why: 'Categorical labels create a binary "pass/fail" perception. A numeric score gives users a target to improve toward, drives return visits ("I went from 61 to 84"), and enables future gamification. User testing confirmed score was more motivating than label.' },
+        { q: 'Security health only vs full portfolio health (performance, diversification)?', a: 'Security health first, strictly scoped.', why: 'Mixing portfolio performance with security health dilutes the core value prop and confuses the user mental model. Security = trust = non-negotiable foundation. Portfolio features can be layered in v2 once trust is established.' },
+        { q: 'Show all issues vs prioritise top 3?', a: 'Show all, prioritised by severity.', why: 'Hiding issues felt dishonest — users need full transparency to trust the scan. But surfacing a wall of 20 issues creates paralysis. Solution: show all, auto-sort by risk severity, highlight top 3 as "Fix These First" with one-click actions.' }
+      ],
+      outcomes: [
+        { val: '🥇 First', lbl: 'Wallet Health Scan in Web3', cls: 'oc-lav' },
+        { val: '4', lbl: 'Health Dimensions Defined', cls: 'oc-navy' },
+        { val: '0→100', lbl: 'Proprietary Scoring Algorithm', cls: 'oc-lav' },
+        { val: '2026', lbl: 'Industry-First Key Release', cls: 'oc-mint' }
+      ]
+    }
+  ],
+  vi: [
+    {
+      tag: 'AI Agent · Web3',
+      name: 'Cypheus Agent',
+      org: 'Ninety Eight (Coin98) · 2025',
+      color: '#00A389',
+      tags: ['AI / ML','Web3','PRD','Mô hình nội bộ','Agile'],
+      challenge: `Hàng triệu người dùng Coin98 Super Wallet đang bỏ cuộc giữa chừng khi thực hiện các thao tác on-chain phức tạp. Ví có hạ tầng mạnh nhưng thiếu lớp thông minh để hướng dẫn người dùng trong DeFi — dẫn đến drop-off cao, tỷ lệ áp dụng tính năng thấp và ticket hỗ trợ ngày càng tăng.`,
+      approach: [
+        'Phỏng vấn 30+ power user theo phương pháp Jobs-to-be-Done để xác định điểm ma sát chính trong các luồng swap, bridge, stake và xem portfolio',
+        'Xác định 5 intent cốt lõi của agent (hướng dẫn swap, định tuyến bridge, tư vấn staking, phân tích portfolio, cảnh báo rủi ro) qua user story mapping',
+        'Phân tích Build vs Buy: đánh giá API LLM bên thứ ba vs mô hình nội bộ theo 4 chiều: chi phí, độ trễ, ngữ cảnh Web3 và bảo mật dữ liệu',
+        'Viết PRD 47 user story với backlog ưu tiên theo RICE; định nghĩa acceptance criteria và benchmark đánh giá mô hình cùng nhóm data science',
+        'Phối hợp 3 squad đa chức năng (ML, backend, UX) qua 4 sprint với demo stakeholder 2 tuần/lần'
+      ],
+      decisions: [
+        { q: 'Xây mô hình nội bộ hay dùng API bên thứ ba (GPT/Claude)?', a: 'Xây mô hình nội bộ.', why: 'Ở quy mô ví, chi phí API per-token tích lũy thành hàng triệu đô/năm. Mô hình nội bộ cho phép kiểm soát dữ liệu huấn luyện đặc thù Web3, giảm độ trễ và không phụ thuộc bên ngoài cho các giao dịch nhạy cảm.' },
+        { q: 'MVP là agent tự động hoàn toàn hay trợ lý hội thoại?', a: 'Trợ lý hội thoại trước.', why: 'Thực thi on-chain tự động mang rủi ro tài chính không thể hoàn tác. Bắt đầu bằng hội thoại xây dựng niềm tin và tạo dữ liệu huấn luyện cho tính năng tự động ở v2 — đây là đánh đổi có chủ đích: tin tưởng trước, tự động hóa sau.' },
+        { q: 'Scope: toàn bộ DeFi hay 5 intent hàng đầu?', a: 'Chỉ 5 intent hàng đầu cho MVP.', why: 'RICE scoring cho thấy 5 intent đầu bao phủ 80% điểm ma sát on-chain. Ship trải nghiệm tập trung, chất lượng cao hơn trải nghiệm rộng, chất lượng thấp — đặc biệt với tính năng AI nơi niềm tin được xây dựng chậm rãi.' }
+      ],
+      outcomes: [
+        { val: '✅ Đúng hạn', lbl: 'Key Release 2025 đã giao', cls: 'oc-mint' },
+        { val: '🤖 Nội bộ', lbl: 'Mô hình AI độc quyền', cls: 'oc-navy' },
+        { val: '5 Intent', lbl: 'Shipped trong scope MVP', cls: 'oc-mint' },
+        { val: '0', lbl: 'Phụ thuộc LLM bên thứ ba', cls: 'oc-coral' }
+      ]
+    },
+    {
+      tag: 'Phát Hiện Gian Lận · AI',
+      name: 'Anomaly Fraud Detection',
+      org: 'Ninety Eight (Coin98) · 2025',
+      color: '#E8431A',
+      tags: ['AI / ML','Bảo mật','Phát hiện gian lận','Web3','UX'],
+      challenge: `Khi user base Coin98 tăng trưởng, gian lận on-chain — hợp đồng drainer, approval giả mạo, token spoofed — cũng tăng theo. Không có lớp phát hiện tự động, nhóm chỉ có thể xử lý sau khi người dùng báo cáo: tài sản đã mất. Mất tiền = mất niềm tin = churn.`,
+      approach: [
+        'Xây phân loại gian lận từ incident report và Web3 threat intelligence: xác định 6 vector tấn công chính (drainer, approval giả, rug pull, honeypot, flash loan, address poisoning)',
+        'Phối hợp data science thiết kế 23 feature tín hiệu on-chain cho huấn luyện mô hình: tuổi hợp đồng, mẫu approval, tín hiệu blacklist, tốc độ giao dịch, bất thường metadata token',
+        'Xác định chiến lược ngưỡng phát hiện: false positive <3% để tránh alert fatigue, tối đa hóa coverage các mẫu gian lận đã biết',
+        'Thiết kế UX cảnh báo với tùy chọn "Tiếp tục" — tôn trọng quyền tự quyết của người dùng Web3 trong khi hiển thị rõ ngữ cảnh rủi ro',
+        'Định nghĩa vòng phản hồi: giao dịch bị gắn cờ được review hàng tuần để tái huấn luyện mô hình với các mẫu gian lận mới'
+      ],
+      decisions: [
+        { q: 'Phát hiện thời gian thực hay theo lô (batch)?', a: 'Thời gian thực, ngay khi ký giao dịch.', why: 'Batch quá chậm — tài sản chuyển trong vài giây. Thời gian thực thêm ~150ms độ trễ nhưng giá trị an toàn vượt trội chi phí UX. Benchmark: người dùng chịu được tối đa 300ms mà không cảm thấy ma sát.' },
+        { q: 'Chặn cứng hay cảnh báo với tùy chọn override?', a: 'Cảnh báo + tùy chọn "Tiếp tục".', why: 'Chặn cứng giao dịch hợp lệ làm mất tin tưởng nhanh hơn việc bỏ sót gian lận. Người dùng Web3 cần quyền tự quyết. Cảnh báo rõ ràng kèm dữ liệu hỗ trợ giúp người dùng ra quyết định tốt hơn mà không tạo trách nhiệm pháp lý khi false positive.' },
+        { q: 'Mô hình nội bộ hay API blacklist bên thứ ba?', a: 'Mô hình nội bộ + blacklist là một trong 23 feature.', why: 'API blacklist chỉ bắt được địa chỉ xấu đã biết — bỏ sót vector tấn công mới. Mô hình nội bộ huấn luyện trên tín hiệu hành vi phát hiện được biến thể gian lận mới. Blacklist là input feature, không phải lớp phát hiện duy nhất.' }
+      ],
+      outcomes: [
+        { val: '⚡ Live', lbl: 'Phát hiện thời gian thực khi ký', cls: 'oc-coral' },
+        { val: '6', lbl: 'Vector tấn công được bao phủ', cls: 'oc-navy' },
+        { val: '23', lbl: 'Feature tín hiệu on-chain', cls: 'oc-coral' },
+        { val: '<3%', lbl: 'Mục tiêu tỷ lệ false positive', cls: 'oc-mint' }
+      ]
+    },
+    {
+      tag: 'Sản phẩm Bảo Mật · Đầu Tiên Web3',
+      name: 'Wallet Health Scan',
+      org: 'Ninety Eight (Coin98) · Key Release 2026',
+      color: '#6B4BC4',
+      tags: ['Khám phá sản phẩm','Zero-to-One','Bảo mật','UX','Web3'],
+      challenge: `Người dùng Web3 tích lũy rủi ro vô hình theo thời gian: approval hợp đồng cũ vẫn còn hoạt động, token dust từ airdrop scam, kết nối protocol rủi ro cao. Chưa có sản phẩm nào trong ngành giải quyết bài toán kiểm tra bảo mật ví chủ động. Không có benchmark để tham khảo — mọi định nghĩa phải xây từ đầu.`,
+      approach: [
+        'Discovery zero-to-one: sprint nghiên cứu 3 tuần kết hợp phỏng vấn người dùng, phân tích dữ liệu on-chain và nghiên cứu tài liệu bảo mật để định nghĩa "sức khỏe ví" từ đầu',
+        'Phát hiện nghiên cứu: 78% người dùng được khảo sát không biết approval token vẫn tồn tại sau khi sử dụng — tiết lộ khoảng trống kiến thức cơ bản mà sản phẩm phải giải quyết',
+        'Xác định 4 Chiều Sức Khỏe qua affinity mapping: Rủi ro Approval, Tập trung Tài sản, Bất thường Hoạt động, Mức độ Phơi nhiễm Protocol',
+        'Xây thuật toán tính điểm có trọng số (0–100) cùng data science: mỗi chiều đóng góp vào điểm tổng thể với trọng số điều chỉnh theo rủi ro',
+        'Thiết kế nguyên tắc UX ưu tiên giáo dục: mỗi vấn đề được phát hiện đều có giải thích ngôn ngữ thường + hành động khắc phục một cú click',
+        'Thực hiện 3 vòng kiểm tra prototype với 15 người dùng; lặp lại trên cách trình bày điểm và độ rõ ràng của hành động trước khi bàn giao kỹ thuật'
+      ],
+      decisions: [
+        { q: 'Điểm sức khỏe số (0–100) hay phân loại (An toàn / Rủi ro / Nguy hiểm)?', a: 'Điểm số (0–100).', why: 'Nhãn phân loại tạo nhận thức "đạt/trượt" nhị phân. Điểm số cho người dùng mục tiêu để cải thiện, thúc đẩy quay lại ("Tôi tăng từ 61 lên 84"), và cho phép gamification sau này. Kiểm tra người dùng xác nhận điểm số có tính thúc đẩy hơn nhãn.' },
+        { q: 'Chỉ sức khỏe bảo mật hay bao gồm cả sức khỏe portfolio (hiệu suất, đa dạng hóa)?', a: 'Chỉ sức khỏe bảo mật, scope chặt chẽ.', why: 'Trộn hiệu suất portfolio với sức khỏe bảo mật làm loãng value prop cốt lõi và gây nhầm lẫn mental model. Bảo mật = niềm tin = nền tảng không thể thỏa hiệp. Tính năng portfolio có thể thêm ở v2 sau khi niềm tin được thiết lập.' },
+        { q: 'Hiển thị tất cả vấn đề hay chỉ ưu tiên top 3?', a: 'Hiển thị tất cả, sắp xếp theo mức độ nghiêm trọng.', why: 'Ẩn vấn đề cảm giác không trung thực — người dùng cần minh bạch đầy đủ để tin tưởng vào scan. Nhưng hiển thị 20 vấn đề cùng lúc gây tê liệt. Giải pháp: hiển thị tất cả, tự sắp xếp theo mức độ rủi ro, làm nổi bật top 3 là "Sửa Những Điều Này Trước" với hành động một click.' }
+      ],
+      outcomes: [
+        { val: '🥇 Đầu tiên', lbl: 'Wallet Health Scan trong Web3', cls: 'oc-lav' },
+        { val: '4', lbl: 'Chiều sức khỏe được định nghĩa', cls: 'oc-navy' },
+        { val: '0→100', lbl: 'Thuật toán tính điểm độc quyền', cls: 'oc-lav' },
+        { val: '2026', lbl: 'Key Release tiên phong ngành', cls: 'oc-mint' }
+      ]
+    }
+  ]
+};
+
+/* ─── MODAL FUNCTIONS ─── */
+let curCase = 0;
+const NAV_HINT = {
+  en: '← → Arrow keys or tabs above to navigate between case studies',
+  vi: '← → Phím mũi tên hoặc tab trên để chuyển case study'
+};
+
+function openModal() {
+  curCase = 0;
+  renderModal();
+  document.getElementById('csModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('csModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function handleOverlayClick(e) { if (e.target === document.getElementById('csModal')) closeModal(); }
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('csModal').classList.contains('open')) return;
+  if (e.key === 'Escape') closeModal();
+  if (e.key === 'ArrowRight') switchCase((curCase + 1) % 3);
+  if (e.key === 'ArrowLeft')  switchCase((curCase + 2) % 3);
+});
+
+function switchCase(idx) {
+  curCase = idx;
+  renderModal();
+}
+
+function renderModal() {
+  const lang = curLang;
+  const c = CASES[lang][curCase];
+
+  // Tabs
+  const tabColors = ['active-0','active-1','active-2'];
+  document.getElementById('modalTabs').innerHTML = CASES[lang].map((cs, i) =>
+    `<button class="mtab ${i === curCase ? tabColors[i] : ''}" onclick="switchCase(${i})">${cs.name}</button>`
+  ).join('');
+
+  // Sidebar meta
+  document.getElementById('csMeta').innerHTML = `
+    <div class="cs-type" style="color:${c.color}">${c.tag}</div>
+    <div class="cs-name">${c.name}</div>
+    <div class="cs-org">${c.org}</div>
+    <div class="cs-tags">${c.tags.map(t => `<span class="cs-tag">${t}</span>`).join('')}</div>
+  `;
+  document.getElementById('csHint').textContent = NAV_HINT[lang];
+
+  // Main content
+  const L = lang === 'vi'
+    ? { ch:'Vấn Đề', ap:'Cách Tiếp Cận', de:'Quyết Định Chủ Chốt', ou:'Kết Quả' }
+    : { ch:'The Challenge', ap:'My Approach', de:'Key Decisions', ou:'Outcomes' };
+
+  document.getElementById('csMain').innerHTML = `
+    <div class="cs-section">
+      <div class="cs-section-label cs-label-challenge">${L.ch}</div>
+      <p>${c.challenge}</p>
+    </div>
+    <div class="cs-section">
+      <div class="cs-section-label cs-label-approach">${L.ap}</div>
+      <ul class="cs-steps">${c.approach.map(a => `<li>${a}</li>`).join('')}</ul>
+    </div>
+    <div class="cs-section">
+      <div class="cs-section-label cs-label-decisions">${L.de}</div>
+      ${c.decisions.map(d => `
+        <div class="decision-card">
+          <div class="dc-q">🤔 ${d.q}</div>
+          <div class="dc-a"><strong>${d.a}</strong></div>
+          <div class="dc-why">Why: ${d.why}</div>
+        </div>`).join('')}
+    </div>
+    <div class="cs-section">
+      <div class="cs-section-label cs-label-outcome">${L.ou}</div>
+      <div class="outcome-grid">
+        ${c.outcomes.map(o => `
+          <div class="outcome-chip ${o.cls}">
+            <span class="oc-val">${o.val}</span>
+            <span class="oc-lbl">${o.lbl}</span>
+          </div>`).join('')}
+      </div>
+    </div>
+  `;
+}
+
+/* ─── LANG SWITCHER ─── */
+let curLang = 'en';
+function switchLang(lang) {
+  curLang = lang;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const v = T[lang][el.dataset.i18n];
+    if (v !== undefined) el.textContent = v;
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const v = T[lang][el.dataset.i18nHtml];
+    if (v !== undefined) el.innerHTML = v;
+  });
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  document.documentElement.lang = lang;
+}
+
+/* ─── NAV ─── */
+window.addEventListener('scroll', () => document.getElementById('nb').classList.toggle('scrolled', scrollY > 20));
+
+/* ─── HAMBURGER ─── */
+function toggleDrawer() {
+  const btn = document.getElementById('hamburger');
+  const drawer = document.getElementById('mobileDrawer');
+  const open = drawer.classList.toggle('open');
+  btn.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+function closeDrawer() {
+  document.getElementById('hamburger').classList.remove('open');
+  document.getElementById('mobileDrawer').classList.remove('open');
+  document.body.style.overflow = '';
+}
+// Close drawer on outside click
+document.addEventListener('click', e => {
+  const drawer = document.getElementById('mobileDrawer');
+  const btn = document.getElementById('hamburger');
+  if (drawer.classList.contains('open') && !drawer.contains(e.target) && !btn.contains(e.target)) closeDrawer();
+});
+
+// Smooth scroll with fixed-nav offset
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (!target) return;
+    e.preventDefault();
+    const offset = document.getElementById('nb').offsetHeight + 8;
+    window.scrollTo({ top: target.getBoundingClientRect().top + scrollY - offset, behavior: 'smooth' });
+  });
+});
+
+/* ─── FADE IN ─── */
+const obs = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); }), {threshold:.1});
+document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+/* ─── SLIDER ─── */
+var cur = 0;
+const track = document.getElementById('sliderTrack');
+const stops = document.querySelectorAll('.tl-stop');
+const dots  = document.querySelectorAll('.sdot');
+function goTo(idx) {
+  cur = ((idx % 5) + 5) % 5;
+  track.style.transform = 'translateX(-' + (cur * 100) + '%)';
+  stops.forEach((s,i) => s.classList.toggle('active', i===cur));
+  dots.forEach((d,i)  => d.classList.toggle('active', i===cur));
+}
+document.addEventListener('keydown', e => { if(e.key==='ArrowLeft') goTo(cur-1); if(e.key==='ArrowRight') goTo(cur+1); });
+let tx=0;
+const vp = document.querySelector('.slider-viewport');
+vp.addEventListener('touchstart', e => { tx = e.touches[0].clientX; },{passive:true});
+vp.addEventListener('touchend',   e => { const dx = e.changedTouches[0].clientX - tx; if(Math.abs(dx)>40) goTo(dx<0?cur+1:cur-1); });
+</script>
+</body>
+</html>
